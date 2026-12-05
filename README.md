@@ -12,3 +12,11 @@ Copy the `include/pqrs` directory into your include directory.
 Then configure your project as follows:
 
 - Add `src/pqrs/osx/autorelease_pool/PQRSOSXAutoreleasePoolImpl.m` to the target with ARC disabled (`-fno-objc-arc`).
+
+## Refreshing vendored dependencies
+
+Run the following command from the repository root.
+
+```shell
+make -C vendor update
+```
